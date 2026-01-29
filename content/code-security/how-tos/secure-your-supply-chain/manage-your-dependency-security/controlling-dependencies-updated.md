@@ -64,21 +64,6 @@ updates:
          interval: "weekly"
     ```
 
-* To specify manifests in the current directory and recursive subdirectories
-
-   ```yaml copy
-   # Specify all directories from the current layer and below recursively,
-   # using globstar, for locations of manifest files
-
-   version: 2
-   updates:
-     - package-ecosystem: "composer"
-       directories:
-         - "**/*"
-       schedule:
-         interval: "weekly"
-   ```
-
 ## Ignoring specific dependencies
 
 If you are not ready to adopt changes from certain dependencies in your project, you can configure {% data variables.product.prodname_dependabot %} to ignore those dependencies when it opens pull requests for version updates and security updates. You can do this using one of the following methods.
